@@ -15,7 +15,7 @@ const content = {
     resumeUrl: "/Muhammad-Haris-Senior-Full-Stack-Developer-CV.pdf",
     availability: "AVAILABLE FOR FREELANCE",
     tagline:
-      "5+ years shipping production mobile & web apps — from pixel-accurate React Native UI to the Node.js APIs underneath. 9 apps live across the App Store and Play Store.",
+      "Senior software engineer and React Native developer with 5+ years shipping production mobile & web apps — from pixel-accurate iOS and Android UI to the Next.js and Node.js code underneath. 9 apps live across the App Store and Play Store.",
     // Animated counters in the hero.
     stats: [
       { value: 5, suffix: "+", label: "Years experience" },

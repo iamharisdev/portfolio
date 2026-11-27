@@ -501,7 +501,7 @@ const socialIcon = (label) => {
 };
 
 export default function Portfolio({ content }) {
-  const { profile, terminalLines, about, experience, education, projects, achievements, skillGroups, contact, footerText } =
+  const { profile, terminalLines, about, experience, education, projects, achievements, skillGroups, contact, footerText, services } =
     content;
   const { progress, scrolled, active } = useScrollState();
   const [theme, toggleTheme] = useTheme();
@@ -820,6 +820,15 @@ export default function Portfolio({ content }) {
               </a>
             ))}
           </div>
+          {services?.length > 0 && (
+            <div className="footer-links footer-services">
+              {services.map((s) => (
+                <a key={s.slug} href={`/${s.slug}`}>
+                  {s.keyword}
+                </a>
+              ))}
+            </div>
+          )}
         </div>
       </footer>
 

@@ -582,3 +582,38 @@ footer{position:relative;z-index:1;padding:28px 0;border-top:1px solid var(--bor
   html{scroll-behavior:auto;}
   .reveal{opacity:1;transform:none;}
 }
+
+/* ─────────────── SERVICE / SEO LANDING PAGES ─────────────── */
+.svc-nav{position:sticky;top:0;z-index:50;background:var(--nav-bg);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);}
+.svc-nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px;}
+.svc-brand{font-family:var(--display);font-weight:800;letter-spacing:-0.02em;}
+.svc-hero{padding:56px 24px 24px;}
+.svc-crumb{font-family:var(--mono);font-size:13px;color:var(--muted);margin-bottom:20px;}
+.svc-crumb a:hover{color:var(--accent);}
+.svc-hero-grid{display:grid;grid-template-columns:1fr 240px;gap:48px;align-items:center;}
+.svc-title{font-family:var(--display);font-weight:800;font-size:clamp(34px,5vw,56px);line-height:1.05;letter-spacing:-0.03em;text-wrap:balance;}
+.svc-sub{color:var(--accent);font-family:var(--mono);font-size:14px;margin:12px 0 18px;}
+.svc-intro{color:var(--text-2);font-size:18px;max-width:68ch;margin-bottom:28px;}
+.svc-photo{position:relative;width:240px;aspect-ratio:1;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow);}
+.svc-photo img{object-fit:cover;}
+.svc-body{padding-bottom:80px;}
+.svc-block{padding:36px 0;border-top:1px solid var(--border);}
+.svc-block h2{font-family:var(--display);font-weight:800;font-size:clamp(22px,3vw,30px);letter-spacing:-0.02em;margin-bottom:14px;}
+.svc-block > p{color:var(--text-2);max-width:72ch;}
+.svc-block a{color:var(--accent);}
+.svc-tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;}
+.svc-projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;}
+.svc-proj{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;}
+.svc-proj-img{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;margin-bottom:14px;background:var(--elevated);}
+.svc-proj-img img{object-fit:cover;}
+.svc-proj h3{font-family:var(--display);font-size:17px;line-height:1.3;margin-bottom:8px;}
+.svc-proj p{color:var(--text-2);font-size:14.5px;}
+.svc-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-weight:600;}
+.svc-faq{margin-bottom:18px;}
+.svc-faq h3{font-size:17px;margin-bottom:4px;}
+.svc-faq p{color:var(--text-2);max-width:72ch;}
+@media(max-width:760px){
+  .svc-hero{padding:36px 16px 16px;}
+  .svc-hero-grid{grid-template-columns:1fr;gap:28px;}
+  .svc-photo{width:160px;order:-1;}
+}

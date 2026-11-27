@@ -1,10 +1,11 @@
 import "./globals.css";
 import content from "../data/content";
+import services from "../data/services";
 
 const siteUrl = "https://iamharisdev.vercel.app";
-const title = "Muhammad Haris — Senior Full Stack Developer";
+const title = "Muhammad Haris — Senior Software Engineer | React Native & Full Stack Developer";
 const description =
-  "Senior full stack developer in Lahore, Pakistan with 5+ years shipping production React Native, Next.js, Node.js and AI-powered apps. 9 apps live on the App Store and Play Store.";
+  "Senior software engineer, React Native developer and full stack developer in Lahore, Pakistan. 5+ years building iOS, Android, Next.js, Node.js and AI apps, with 9 mobile apps live on the App Store and Play Store.";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
@@ -17,8 +18,14 @@ export const metadata = {
     "Muhammad Haris",
     "iamharisdev",
     "Senior Full Stack Developer",
+    "Full Stack Developer",
+    "Senior Software Engineer",
     "React Native Developer",
+    "Senior React Native Developer",
     "Mobile App Developer",
+    "Mobile Developer",
+    "React Native Developer Pakistan",
+    "React Native Developer Lahore",
     "Next.js Developer",
     "Node.js Developer",
     "Expo",
@@ -56,7 +63,16 @@ const jsonLd = {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
       name: profile.name,
-      jobTitle: profile.role,
+      jobTitle: [profile.role, "Senior Software Engineer", "React Native Developer", "Mobile App Developer"],
+      description,
+      worksFor: { "@type": "Organization", name: content.experience[0].company },
+      alumniOf: { "@type": "CollegeOrUniversity", name: content.education[0].place },
+      hasOccupation: services.map((s) => ({
+        "@type": "Occupation",
+        name: s.keyword,
+        occupationLocation: { "@type": "City", name: "Lahore" },
+        url: `${siteUrl}/${s.slug}`,
+      })),
       url: siteUrl,
       image: `${siteUrl}${profile.photo}`,
       email: `mailto:${contact.email}`,
@@ -64,6 +80,14 @@ const jsonLd = {
       sameAs: contact.socials.map((s) => s.url),
       knowsAbout: ["React Native", "Expo", "React", "Next.js", "Node.js", "TypeScript", "PostgreSQL", "MongoDB", "Firebase", "AI integrations"],
       knowsLanguage: ["English", "Urdu"],
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${siteUrl}/#page`,
+      url: siteUrl,
+      name: title,
+      mainEntity: { "@id": `${siteUrl}/#person` },
+      isPartOf: { "@id": `${siteUrl}/#website` },
     },
     {
       "@type": "WebSite",
